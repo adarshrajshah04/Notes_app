@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+
+*{
+  
+  box-sizing: border-box;
+}
+
+.scrol::-webkit-scrollbar{
+
+display: none;
+}
