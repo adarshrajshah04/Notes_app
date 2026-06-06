@@ -1,16 +1,93 @@
-# React + Vite
+# 📝 Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive Notes App built using **React**, **Vite**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+This application allows users to quickly create notes by adding a title and details. Once a note is no longer needed, it can be deleted easily with a single click.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+https://adarshrajshah04.github.io/Notes_app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Add notes with a title
+* Add detailed descriptions for notes
+* Delete notes when they are no longer needed
+* Instant UI updates using React state
+* Responsive design for desktop and mobile devices
+* Simple and clean user interface
+
+---
+
+## 🛠️ Technologies Used
+
+* React.js
+* Vite
+* Tailwind CSS
+* JavaScript (ES6+)
+
+---
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/adarshrajshah04/Notes_app.git
+```
+
+Move into the project folder:
+
+```bash
+cd Notes_app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔨 Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 🚀 Deployment
+
+This project is deployed using GitHub Pages.
+
+---
+
+## 📚 What I Learned
+
+* React Components
+* React Hooks (`useState`)
+* Controlled Forms
+* Event Handling
+* Rendering Lists using `.map()`
+* State Management
+* Tailwind CSS Styling
+* Git & GitHub
+* GitHub Pages Deployment
+
+---
+
+## 👨‍💻 Author
+
+**Adarsh Raj**
+
+GitHub: https://github.com/adarshrajshah04
